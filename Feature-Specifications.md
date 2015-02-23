@@ -1,4 +1,4 @@
-Proxy / Registrar
+[Proxy / Registrar](https://github.com/swarmcom/swarmcom.github.io/wiki/Proxy-and-Registrar-Specifications)
 
 REST Interface
 
