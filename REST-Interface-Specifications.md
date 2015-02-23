@@ -1,5 +1,20 @@
 # Overview
-A detailed description of the product / feature and its components.
+Yard - Yet Another REST Daemon
+
+Originally developed by eZuce for configuring services on remote servers.
+
+YARD is extensible using plug-ins.
+
+1.  Plugins can be added to YARD by implementing a C++ interface.  
+2.  Plugins are automatically loaded from a certain directory.  No need for any configuration.
+3.  Plugins can subscribe to changes on certain documents and they get notified by yard.
+  Example, you can subscribe to change events for /root/my/cool/app/*.
+  The plugin gets notified every time a change is detected within this document tree.
+4.  Plugins can export API calls.
+  Example:  A plugin can export   /root/api/plugin/dosomecoolstuffhere.
+
+With the above and YARD's built-in process put together, implementors can expose their application specific api and configuration and produce the required management / monitoring / configuration using their respective plugin.
+
 
 # Architecture Diagram
 A detailed architecture diagram of how the feature is planned to be implemented.
