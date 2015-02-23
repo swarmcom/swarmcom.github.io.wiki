@@ -4,6 +4,8 @@
 
 [Voicemail](https://github.com/swarmcom/swarmcom.github.io/wiki/Voicemail-Specifications)
 
+[Message Waiting Indicator](https://github.com/swarmcom/swarmcom.github.io/wiki/MWI-Specifications)
+
 [Audio Conferencing](https://github.com/swarmcom/swarmcom.github.io/wiki/Audio-Conferencing-Specifications)
 
 [Call Detail](https://github.com/swarmcom/swarmcom.github.io/wiki/Call-Detail-Specifications)
