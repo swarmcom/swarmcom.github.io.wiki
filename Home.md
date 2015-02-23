@@ -18,7 +18,7 @@ Hardware
 
 Troubleshooting
 
-Development
+[Development](https://github.com/swarmcom/swarmcom.github.io/wiki/Development)
 
 FAQ
 
