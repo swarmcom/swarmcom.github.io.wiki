@@ -1,5 +1,7 @@
 Proxy / Registrar
 
+REST Interface
+
 Voicemail
 
 Audio Conferencing
